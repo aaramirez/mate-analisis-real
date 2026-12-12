@@ -1,0 +1,11 @@
+# Análisis real
+
+> Los fundamentos del cálculo demostrados: completitud y numerabilidad de los reales, topología de la recta, continuidad y continuidad uniforme, derivada, integral de Riemann e integrales impropias.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mate-analisis-real/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mate-analisis-real/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/mate-analisis-real/temario.md)
